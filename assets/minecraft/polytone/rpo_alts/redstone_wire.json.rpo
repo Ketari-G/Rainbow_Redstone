@@ -1,0 +1,68 @@
+{
+    condition: "true",
+    expansions: {
+        r0: "dust.color.ss0.r / 255",
+        g0: "dust.color.ss0.g / 255",
+        b0: "dust.color.ss0.b / 255",
+
+        r1: "dust.color.ss1.r / 255",
+        g1: "dust.color.ss1.g / 255",
+        b1: "dust.color.ss1.b / 255",
+        
+        r2: "dust.color.ss2.r / 255",
+        g2: "dust.color.ss2.g / 255",
+        b2: "dust.color.ss2.b / 255",
+        
+        r3: "dust.color.ss3.r / 255",
+        g3: "dust.color.ss3.g / 255",
+        b3: "dust.color.ss3.b / 255",
+        
+        r4: "dust.color.ss4.r / 255",
+        g4: "dust.color.ss4.g / 255",
+        b4: "dust.color.ss4.b / 255",
+        
+        r5: "dust.color.ss5.r / 255",
+        g5: "dust.color.ss5.g / 255",
+        b5: "dust.color.ss5.b / 255",
+        
+        r6: "dust.color.ss6.r / 255",
+        g6: "dust.color.ss6.g / 255",
+        b6: "dust.color.ss6.b / 255",
+        
+        r7: "dust.color.ss7.r / 255",
+        g7: "dust.color.ss7.g / 255",
+        b7: "dust.color.ss7.b / 255",
+        
+        r8: "dust.color.ss8.r / 255",
+        g8: "dust.color.ss8.g / 255",
+        b8: "dust.color.ss8.b / 255",
+        
+        r9: "dust.color.ss9.r / 255",
+        g9: "dust.color.ss9.g / 255",
+        b9: "dust.color.ss9.b / 255",
+        
+        r10: "dust.color.ss10.r / 255",
+        g10: "dust.color.ss10.g / 255",
+        b10: "dust.color.ss10.b / 255",
+        
+        r11: "dust.color.ss11.r / 255",
+        g11: "dust.color.ss11.g / 255",
+        b11: "dust.color.ss11.b / 255",
+        
+        r12: "dust.color.ss12.r / 255",
+        g12: "dust.color.ss12.g / 255",
+        b12: "dust.color.ss12.b / 255",
+        
+        r13: "dust.color.ss13.r / 255",
+        g13: "dust.color.ss13.g / 255",
+        b13: "dust.color.ss13.b / 255",
+        
+        r14: "dust.color.ss14.r / 255",
+        g14: "dust.color.ss14.g / 255",
+        b14: "dust.color.ss14.b / 255",
+        
+        r15: "dust.color.ss15.r / 255",
+        g15: "dust.color.ss15.g / 255",
+        b15: "dust.color.ss15.b / 255"
+    }
+}

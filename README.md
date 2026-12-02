@@ -5,9 +5,17 @@ This repo is mainly used for me to keep track of things and branches and file hi
 
 ---
 
+in progress stuff tracking:
+- 1.21.1 rr sodium works (somewhat) correctly. why no functional in 26.3 with seemingly same functionality?? needs more testing ig...
+- to implement proper tint index setting if polytone is present - how tf? look into rpo functions
+- van dot 0 1 15 hardcoded tint index rn
+- polytone color customization from rpo options seems to be fully functional - double check needed
+- changed ss0 to not be pure pitch black again for parity lol
+
 ### To be done:
 - sodium color customization
 - shaded toggle
+- vanilla 3D + pbr(?) toggle?
 - presets
 - other redstone components
 

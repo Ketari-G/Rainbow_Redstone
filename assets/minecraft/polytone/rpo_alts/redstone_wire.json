@@ -1,0 +1,180 @@
+{
+  "colormap": {
+    "0": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r0}",
+        "green": "${g0}",
+        "blue": "${b0}"
+      }
+    },
+    "1": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r1}",
+        "green": "${g1}",
+        "blue": "${b1}"
+      }
+    },
+    "2": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r2}",
+        "green": "${g2}",
+        "blue": "${b2}"
+      }
+    },
+    "3": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r3}",
+        "green": "${g3}",
+        "blue": "${b3}"
+      }
+    },
+    "4": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r4}",
+        "green": "${g4}",
+        "blue": "${b4}"
+      }
+    },
+    "5": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r5}",
+        "green": "${g5}",
+        "blue": "${b5}"
+      }
+    },
+    "6": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r6}",
+        "green": "${g6}",
+        "blue": "${b6}"
+      }
+    },
+    "7": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r7}",
+        "green": "${g7}",
+        "blue": "${b7}"
+      }
+    },
+    "8": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r8}",
+        "green": "${g8}",
+        "blue": "${b8}"
+      }
+    },
+    "9": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r9}",
+        "green": "${g9}",
+        "blue": "${b9}"
+      }
+    },
+    "10": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r10}",
+        "green": "${g10}",
+        "blue": "${b10}"
+      }
+    },
+    "11": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r11}",
+        "green": "${g11}",
+        "blue": "${b11}"
+      }
+    },
+    "12": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r12}",
+        "green": "${g12}",
+        "blue": "${b12}"
+      }
+    },
+    "13": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r13}",
+        "green": "${g13}",
+        "blue": "${b13}"
+      }
+    },
+    "14": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r14}",
+        "green": "${g14}",
+        "blue": "${b14}"
+      }
+    },
+    "15": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "${r15}",
+        "green": "${g15}",
+        "blue": "${b15}"
+      }
+    }
+  }
+}

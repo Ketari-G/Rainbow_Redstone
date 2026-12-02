@@ -9,9 +9,9 @@
         dust: {
             color: {
                 ss0: {
-                    r: {type: "number", default: 0},
-                    g: {type: "number", default: 0},
-                    b: {type: "number", default: 0}
+                    r: {type: "number", default: 36},
+                    g: {type: "number", default: 36},
+                    b: {type: "number", default: 36}
                 },
                 ss1: {
                     r: {type: "number", default: 71},

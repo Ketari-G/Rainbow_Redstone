@@ -1,0 +1,4 @@
+{
+    condition: "false",
+    fallback: "assets/minecraft/polytone/rpo_alts/redstone_wire.json"
+}

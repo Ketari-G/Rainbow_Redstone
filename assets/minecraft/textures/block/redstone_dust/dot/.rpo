@@ -1,0 +1,4 @@
+{
+    condition: "!version('polytone', '*')",
+    fallback: "assets/minecraft/textures/block/redstone_dust/rpo_alts/dot/"
+}

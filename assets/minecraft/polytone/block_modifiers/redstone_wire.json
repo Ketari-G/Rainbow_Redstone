@@ -1,0 +1,40 @@
+{
+  "colormap": {
+    "0": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "0.1406",
+        "green": "0.1406",
+        "blue": "0.1406"
+      }
+    },
+    "1": {
+      "triangular": false,
+      "biome_blend": false,
+      "x_axis": "0",
+      "y_axis": "0",
+      "color_modifier": {
+        "red": "0.2784",
+        "green": "0.3098",
+        "blue": "0.3216"
+      }
+    },
+    "2": "minecraft:redust_2",
+    "3": "minecraft:redust_3",
+    "4": "minecraft:redust_4",
+    "5": "minecraft:redust_5",
+    "6": "minecraft:redust_6",
+    "7": "minecraft:redust_7",
+    "8": "minecraft:redust_8",
+    "9": "minecraft:redust_9",
+    "10": "minecraft:redust_10",
+    "11": "minecraft:redust_11",
+    "12": "minecraft:redust_12",
+    "13": "minecraft:redust_13",
+    "14": "minecraft:redust_14",
+    "15": "minecraft:redust_15"
+  }
+}
