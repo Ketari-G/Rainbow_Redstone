@@ -3,6 +3,7 @@
     expansions: {
       high: "dust.height + 0.02",
       wide1: "8 - dust.width / 2 - listOf(1, 0)[dust.dotSize + 0]",
-      wide2: "8 + dust.width / 2 + listOf(1, 0)[dust.dotSize + 0]"
+      wide2: "8 + dust.width / 2 + listOf(1, 0)[dust.dotSize + 0]",
+      tint: "(version('polytone', '*') & version('sodium', '*')) ? 8 : -1"
     }
 }

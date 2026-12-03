@@ -9,8 +9,8 @@
             "to": [ 10, 16, ${high} ],
             "shade": false,
             "faces": {
-                "south": { "uv": [ 8, 0, 12, 16 ], "texture": "#line", "tintindex": -1 },
-                "north": { "uv": [ 12, 0, 8, 16 ], "texture": "#line", "tintindex": -1 }
+                "south": { "uv": [ 8, 0, 12, 16 ], "texture": "#line", "tintindex": ${tint} },
+                "north": { "uv": [ 12, 0, 8, 16 ], "texture": "#line", "tintindex": ${tint} }
             }
         }
     ]

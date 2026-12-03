@@ -5,15 +5,7 @@ This repo is mainly used for me to keep track of things and branches and file hi
 
 ---
 
-in progress stuff tracking:
-- 1.21.1 rr sodium works (somewhat) correctly. why no functional in 26.3 with seemingly same functionality?? needs more testing ig...
-- to implement proper tint index setting if polytone is present - how tf? look into rpo functions
-- van dot 0 1 15 hardcoded tint index rn
-- polytone color customization from rpo options seems to be fully functional - double check needed
-- changed ss0 to not be pure pitch black again for parity lol
-
 ### To be done:
-- sodium color customization
 - shaded toggle
 - vanilla 3D + pbr(?) toggle?
 - presets
@@ -21,10 +13,11 @@ in progress stuff tracking:
 
 ### Random stuff to keep track of color wise:
 - transparent stuff in-game gets affected by alpha customization in versions 1.21+ (didnt actually test but def not <=1.20.2)
-- stained glass 2/3 dots alpha = 0.61
-- stained glass outline alpha = 0.64
 - redstone dust alpha = 0.99 for sodium compat. signal strengh detection works by checking for every individual red value of the texture. its not an "optimal" solution, but its the simplest as of right now
 - numbers alpha = 0.98 same reason, but havnt found a good way to separate it further
+- with sodium color customization is done via polytone by giving each signal strengh its own tint index, and resource expanding with rpo for every color
+- all dust is turned grayscale alpha = 1.0 when sodium & polytone is present, otherwise uses vanilla
+- ss0 is not "true" pitch black
 
 ### Random stuff to keep track of version wise:
 - 1.13 - 1.15: redstone_wire.json blockstate needs to declare "line" redstone for any side to use the respective line model for both opposite cardinal directions *(n-s/w-e)*, otherwise dust displays wrong *(cut in half)* due to "illegal" states being legal back then *(single dir line)*. 1.16+ works fine with same file, with a caveat that illegal states are no longer visually displayed as illegal *(which vanilla does do)*. has been rewritten properly and no longer needs changing
@@ -44,12 +37,13 @@ in progress stuff tracking:
 - somewhere <1.20 (?): integer in respackopts.json5 are not supported?? use number instead
 - idefk whats happening with this shit <1.20 like, rpo support is only 1.20.1+ (rpo v12)
 - v12 doesnt have support for outside muscripts, using in-line `lineOf(x, y)[packId.entry + 0]`
+- tint index setting with `check ? 0 : -1`
 - rpo presets are from 1.21.1+
 
 ---
 
 <details>
-  <summary>Resource pack structure (v2.0.0)</summary>
+  <summary>Resource pack structure (v2.1.0)</summary>
   
 ```
 └── Rainbow_Redstone/
@@ -93,6 +87,14 @@ in progress stuff tracking:
     │       │               ├── default/
     │       │               ├── up/
     │       │               └── raised/
+    │       ├── polytone/
+    │       │   ├── block_modifiers/
+    │       │   │   ├── redstone_wire.json - there so nothing throws errors. may be able to be empty xd?
+    │       │   │   ├── redstone_wire.json.rpo - replaces it with the one in rpo_alts/ when rpo is present
+    │       │   │   └── redstone_wire_x.png - 16 white 1x1 pixels that are the actual colormaps, x is tint value
+    │       │   └── rpo_alts/
+    │       │       ├── redstone_wire.json - the actual one I use with rpo resource expansion
+    │       │       └── redstone_wire.json.rpo - resource expands all rgb ss values into polytone
     │       ├── rpo_models/
     │       │   └── block/
     │       │       └── redstone_dust/
@@ -148,11 +150,13 @@ in progress stuff tracking:
     │               └── redstone_dust/
     │                   ├── particle.png - particle used for all dust models
     │                   ├── dot/ - merged 4 textures into one png
+    │                   │   ├── .rpo - if polytone & sodium present, use rpo_alt/dot/ instead
     │                   │   ├── 0123.png
     │                   │   ├── 4567.png
     │                   │   ├── 8901.png
     │                   │   └── 2345.png
     │                   ├── ns/ - merged 4 textures into one png
+    │                   │   ├── .rpo - if polytone & sodium present, use rpo_alt/ns/ instead
     │                   │   ├── 0123.png
     │                   │   ├── 4567.png
     │                   │   ├── 8901.png
@@ -166,7 +170,24 @@ in progress stuff tracking:
     │                   │   ├── num2.png.rpo
     │                   │   ├── num3.png
     │                   │   └── num3.png.rpo
+    │                   ├── rpo_alts/ - contains all grayscale textures for the dust
+    │                   │   ├── dot/
+    │                   │   │   ├── 0123.png
+    │                   │   │   ├── 4567.png
+    │                   │   │   ├── 8901.png
+    │                   │   │   └── 2345.png
+    │                   │   ├── ns/
+    │                   │   │   ├── 0123.png
+    │                   │   │   ├── 4567.png
+    │                   │   │   ├── 8901.png
+    │                   │   │   └── 2345.png
+    │                   │   └── we/
+    │                   │       ├── 0123.png
+    │                   │       ├── 4567.png
+    │                   │       ├── 8901.png
+    │                   │       └── 2345.png
     │                   └── we/ - merged 4 textures into one png
+    │                       ├── .rpo - if polytone & sodium present, use rpo_alt/we/ instead
     │                       ├── 0123.png
     │                       ├── 4567.png
     │                       ├── 8901.png

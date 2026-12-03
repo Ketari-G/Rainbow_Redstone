@@ -6,6 +6,7 @@
       "assets/minecraft/rpo_models/block/redstone_dust/float3d/s/10.json"
     ],
     expansions: {
-      high: "dust.height + 0.02"
+      high: "dust.height + 0.02",
+      tint: "(version('polytone', '*') & version('sodium', '*')) ? 10 : -1"
     }
 }

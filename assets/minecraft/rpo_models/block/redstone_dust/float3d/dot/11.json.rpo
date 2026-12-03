@@ -4,6 +4,7 @@
       highL: "dust.height + 8 - dust.width / 2 - listOf(1, 0)[dust.dotSize + 0]",
       highH: "dust.height + 8 + dust.width / 2 + listOf(1, 0)[dust.dotSize + 0]",
       wide1: "8 - dust.width / 2 - listOf(1, 0)[dust.dotSize + 0]",
-      wide2: "8 + dust.width / 2 + listOf(1, 0)[dust.dotSize + 0]"
+      wide2: "8 + dust.width / 2 + listOf(1, 0)[dust.dotSize + 0]",
+      tint: "(version('polytone', '*') & version('sodium', '*')) ? 11 : -1"
     }
 }

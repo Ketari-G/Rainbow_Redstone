@@ -9,8 +9,8 @@
             "to": [ 12, ${high}, 12 ],
             "shade": false,
             "faces": {
-                "up": { "uv": [ 0, 0, 8, 8 ], "texture": "#line", "tintindex": 0 },
-                "down": { "uv": [ 0, 8, 8, 0 ], "texture": "#line", "tintindex": 0 }
+                "up": { "uv": [ 0, 0, 8, 8 ], "texture": "#line", "tintindex": ${tint} },
+                "down": { "uv": [ 0, 8, 8, 0 ], "texture": "#line", "tintindex": ${tint} }
             }
         }
     ]
